@@ -1,0 +1,15 @@
+# =============================================================
+# requirements.txt — Dependencies for Real-Time Detection App
+# =============================================================
+# Install all at once:  pip install -r requirements.txt
+# =============================================================
+
+# --- Core Libraries ---
+opencv-python>=4.8.0          # Webcam capture & image processing
+mediapipe>=0.10.18            # Google's face + hand detection (Tasks API)
+deepface>=0.0.89              # Facial expression / emotion recognition
+tf-keras>=2.16.0              # Required backend for DeepFace models
+
+# --- Compatibility ---
+protobuf>=4.25,<6             # Required by both MediaPipe & TensorFlow
+numpy>=2.0                    # Array / matrix operations (used by all above)
